@@ -6,6 +6,8 @@
 package io.openapiprocessor.micronaut
 
 import io.openapiprocessor.micronaut.processor.MicronautServiceV2
+import io.openapiprocessor.test.API_32
+import io.openapiprocessor.test.MT_X
 import io.openapiprocessor.test.TestParams2
 import io.openapiprocessor.test.TestSet
 import io.openapiprocessor.test.join
@@ -16,6 +18,7 @@ val ALL_3x: List<TestParams2> = join(
     emptyList(),
     tests("bean-validation-introspected"),
     testX("endpoint-http-mapping"),
+    tests("endpoint-http-mapping-32", apis = listOf(API_32), modelTypes = MT_X),
     tests("params-complex-data-types"),
     testX("params-pageable-mapping"),
     testX("params-path-simple-data-types"),

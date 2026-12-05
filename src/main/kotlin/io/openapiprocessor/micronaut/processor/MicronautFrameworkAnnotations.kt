@@ -69,7 +69,8 @@ private val MAPPING_ANNOTATIONS = hashMapOf(
     HttpMethod.PATCH   to Annotation(getAnnotationName("Patch")),
     HttpMethod.POST    to Annotation(getAnnotationName("Post")),
     HttpMethod.PUT     to Annotation(getAnnotationName("Put")),
-    HttpMethod.TRACE   to Annotation(getAnnotationName("Trace"))
+    HttpMethod.TRACE   to Annotation(getAnnotationName("Trace")),
+    HttpMethod.QUERY   to Annotation(getAnnotationName("Query"))
 )
 
 private val PARAMETER_ANNOTATIONS = hashMapOf(
