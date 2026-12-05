@@ -1,8 +1,6 @@
 [versions]
 processor = "2027.1-SNAPSHOT"
 
-kotlin = "2.4.10"
-
 api = "2024.2"
 base = "2026.4"
 
