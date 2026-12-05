@@ -1,5 +1,5 @@
 [versions]
-processor = "2026.4-SNAPSHOT"
+processor = "2026.4"
 
 kotlin = "2.4.10"
 
