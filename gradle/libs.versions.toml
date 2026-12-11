@@ -4,7 +4,7 @@ processor = "2027.1-SNAPSHOT"
 api = "2024.2"
 base = "2026.4"
 
-micronaut = "5.2.7"
+micronaut = "5.2.9"
 
 [libraries]
 openapi-processor-api = { module = "io.openapiprocessor:openapi-processor-api", version.ref = "api" }
